@@ -2,6 +2,10 @@
 
 Every change to a DropOut rule, by plugin version (`.claude-plugin/plugin.json`).
 
+## 0.12.0 — 2026-12-08
+
+- **Less silkscreen** (chapter 05): reference designators only where someone will look for one (ICs, connectors, transistors, inductors, crystals, relays, test points, and the passives handled in bring-up). Capacitors, diodes, fiducials, and ordinary resistors carry none. A designator that collides with other silkscreen moves to a free spot or is removed. Before: every designator, readable after assembly. Decided on Node60 (user, 2026-12-08). Version 0.11.0 is the enclosure-drawing skill (pull request 13, open on this date).
+
 ## 0.10.1 — 2026-10-29
 
 - Chapter 05: Node60's answers to project questions 6 (environment) and 7 (dielectrics) recorded in the worked example. No rule change.
