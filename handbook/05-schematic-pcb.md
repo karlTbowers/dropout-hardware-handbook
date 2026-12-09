@@ -222,7 +222,7 @@ Every part carrying voltage, current or power is derated:
 
 ## PCB (proposed defaults)
 
-- **Stackup:** 4 layers minimum for any board with a high-speed bus or a switching regulator; 2 oz outer copper for high-current paths. Final stackup per board in the architecture document.
+- **Stackup:** 4 layers minimum for any board with a high-speed bus or a switching regulator. Copper weight is chosen per layer and per board, from the current each layer carries with its allowed temperature rise and voltage drop, the finest track and space the board needs on that layer, and the fab house's limits and price for that weight. Record each layer's weight and the reason in the architecture document, with the final stackup.
 - **Rules:** start from the chosen fab house's standard capability; record the fab house and its rule set in the board's `CLAUDE.md` and `.kicad_dru`.
 - **High-current paths:** every path above ~3 A gets its copper width, thickness, and via count calculated and noted on the PCB or in `docs/`.
 - **Exposed pads:** follow each datasheet's thermal-via recommendation.
