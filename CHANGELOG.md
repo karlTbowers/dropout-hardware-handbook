@@ -2,6 +2,10 @@
 
 Every change to a DropOut rule, by plugin version (`.claude-plugin/plugin.json`).
 
+## 0.13.0 — 2026-12-09
+
+- **Copper weight is chosen per layer and per board** (chapter 05, PCB): from the current each layer carries with its allowed temperature rise and voltage drop, the finest track and space the board needs on that layer, and the fab house's limits and price for that weight; each layer's weight and the reason are recorded in the architecture document. Before: 2 oz outer copper for high-current paths, whatever the board. The rule that every path above about 3 A has its width, thickness and via count calculated is unchanged. Node60 is why: its battery current runs in 2 oz inner planes, and its 1 oz outer layers carry 0.10 mm BGA escape tracks that 2 oz copper could not.
+
 ## 0.12.0 — 2026-12-08
 
 - **Less silkscreen** (chapter 05): reference designators only where someone will look for one (ICs, connectors, transistors, inductors, crystals, relays, test points, and the passives handled in bring-up). Capacitors, diodes, fiducials, and ordinary resistors carry none. A designator that collides with other silkscreen moves to a free spot or is removed. Before: every designator, readable after assembly. Decided on Node60 (user, 2026-12-08). Version 0.11.0 is the enclosure-drawing skill (pull request 13, open on this date).
