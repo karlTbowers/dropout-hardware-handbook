@@ -227,4 +227,8 @@ Every part carrying voltage, current or power is derated:
 - **High-current paths:** every path above ~3 A gets its copper width, thickness, and via count calculated and noted on the PCB or in `docs/`.
 - **Exposed pads:** follow each datasheet's thermal-via recommendation.
 - **Return paths:** keep high di/dt loops away from analog sense, clock, and network lines; describe the ground strategy in the architecture document.
-- **Silkscreen:** reference designators readable after assembly; connector pin 1 and polarity marked; board name, revision, and DropOut on the top side.
+- **Silkscreen:** as little as the board needs.
+  - **Reference designators only where someone will look for one:** ICs, connectors, transistors, inductors, crystals, relays, test points, and the passives handled in bring-up (shunts, 0 Ω and other links, positions that are not fitted). Capacitors, diodes, fiducials, and ordinary resistors carry none: hide the reference on the footprint and find the part in the KiCad layout.
+  - **A designator that is shown is readable after assembly:** never under a part, never on a pad. One that collides with other silkscreen moves to a free spot beside its part; if there is none, it is removed, not squeezed in.
+  - Footprint graphics stay: connector pin 1 and polarity marked.
+  - Board name, revision, and DropOut on the top side.
